@@ -58,7 +58,7 @@ classDiagram
     Equipe "1" <--> "*" Joueur
 ```
 
-Dans le diagramme, `~` signifie `internal` : visible seulement dans le projet `Foot.Domaine`. //q7
+Dans le diagramme, `~` signifie `internal` : visible seulement dans le projet `Foot.Domaine`. //q
 
 | Dossier | Rôle |
 |---|---|
@@ -73,7 +73,7 @@ Dans le diagramme, `~` signifie `internal` : visible seulement dans le projet `F
 | Q1, Q2, Q11, Q15, Q20 : objet, lecture seule, `private`, `ToString`, Arrange/Act/Assert | `ObjetTests.cs` | `Equipe.cs`, `Program.cs` |
 | Q3, Q4 : constructeurs, `: this()` | `ConstructeurTests.cs` | `Equipe.cs` |
 | Q5 : références | `ReferenceTests.cs` | `Program.cs` |
-| Q6, Q7, Q8, Q18 : lien dans les deux sens, `internal`, `IReadOnlyList`, `Assert.Same` | `BinavigabiliteTests.cs` | `Equipe.cs`, `Joueur.cs` |
+| Q6, Q7, Q8, Q18 : lien dans les deux sens, `internal`, `IReadOnlyList`, `Assert.Same` | `BinavigabiliteTests.cs` | `Equipe.cs`, `Joueur.cs` | //q8
 | Q9, Q10, Q16, Q17 : règles métier, ordre des instructions, exceptions, `[Theory]` | `RegleTests.cs` | `Joueur.cs` |
 | Q12, Q13, Q14 : `readonly`, `const`, `this` | — | `Joueur.cs` |
 | Q19 : multiplicités | ce README (diagramme) | `Joueur.cs` |
