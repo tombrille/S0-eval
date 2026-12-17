@@ -58,7 +58,7 @@ classDiagram
     Equipe "1" <--> "*" Joueur
 ```
 
-Dans le diagramme, `~` signifie `internal` : visible seulement dans le projet `Foot.Domaine`.
+Dans le diagramme, `~` signifie `internal` : visible seulement dans le projet `Foot.Domaine`. //q7
 
 | Dossier | Rôle |
 |---|---|
