@@ -14,7 +14,7 @@ public class ObjetTests
 
         var autreNantes = new Equipe("FC Nantes", "Le jeu à la nantaise");
 
-        Assert.NotSame(nantes, autreNantes);   // même contenu, mais deux objets
+        Assert.NotSame(nantes, autreNantes);   // même contenu, mais deux objets        //q20
     }
 
     // Kahoot Q2 — Nom n'a qu'un get : on le lit, on ne le modifie pas.
