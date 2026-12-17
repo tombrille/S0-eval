@@ -14,7 +14,7 @@ public class BinavigabiliteTests
 
         var lafont = new Joueur("Lafont", 1, nantes);
 
-        Assert.Same(nantes, lafont.Equipe);
+        Assert.Same(nantes, lafont.Equipe); //q18
     }
 
     // Kahoot Q6 — sens Equipe → Joueur : le lien retour existe aussi.
