@@ -18,7 +18,7 @@ public class RegleTests
     // Kahoot Q16 — un numéro hors de 1 à 99 : ArgumentOutOfRangeException.
     // Kahoot Q17 — une [Theory] avec deux [InlineData] : xUnit lance DEUX tests.
     [Theory]
-    [InlineData(0)]
+    [InlineData(0)] //q17
     [InlineData(100)]
     public void Un_numero_hors_de_1_a_99_est_refuse(int numero)
     {
