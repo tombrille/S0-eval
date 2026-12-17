@@ -16,7 +16,7 @@ public class Joueur
 
     // Le lien se crée dans les DEUX sens, ici et seulement ici.
     // Kahoot Q6 — après new Joueur(…, nantes) : le joueur connaît nantes ET nantes connaît le joueur.
-    public Joueur(string nom, int numero, Equipe equipe)
+    public Joueur(string nom, int numero, Equipe equipe)    //q6
     {
         // Valider AVANT de créer le lien : sinon l'équipe garderait un joueur refusé.
         // Kahoot Q10 — le if est en tête pour ne jamais lier un joueur refusé.
